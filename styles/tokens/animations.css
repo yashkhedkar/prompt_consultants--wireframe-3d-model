@@ -1,0 +1,247 @@
+/**
+ * ANIMATION TOKENS
+ * Premium motion design system
+ */
+
+:root {
+  /* ========================================
+     DURATIONS
+     ======================================== */
+  --duration-instant: 100ms;
+  --duration-fastest: 150ms;
+  --duration-faster: 200ms;
+  --duration-fast: 300ms;
+  --duration-normal: 400ms;
+  --duration-slow: 500ms;
+  --duration-slower: 700ms;
+  --duration-slowest: 1000ms;
+
+  /* ========================================
+     EASING FUNCTIONS
+     ======================================== */
+  /* Standard easing */
+  --ease-linear: linear;
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Custom easing - Smooth */
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-smooth-in: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  --ease-smooth-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+
+  /* Power curves (from GSAP) */
+  --ease-power1-in: cubic-bezier(0.55, 0.085, 0.68, 0.53);
+  --ease-power1-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-power2-in: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  --ease-power2-out: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-power3-in: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+  --ease-power3-out: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-power4-in: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+  --ease-power4-out: cubic-bezier(0.19, 1, 0.22, 1);
+
+  /* Back (overshoot) */
+  --ease-back-in: cubic-bezier(0.6, -0.28, 0.735, 0.045);
+  --ease-back-out: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --ease-back-in-out: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  /* Elastic (spring-like) */
+  --ease-elastic-in: cubic-bezier(0.5, -0.5, 0.75, 1.5);
+  --ease-elastic-out: cubic-bezier(0.25, 1.5, 0.5, 1.5);
+
+  /* Bounce */
+  --ease-bounce-out: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ========================================
+     ANIMATION PRESETS
+     ======================================== */
+  /* Fade */
+  --anim-fade-in: fadeIn var(--duration-normal) var(--ease-out);
+  --anim-fade-out: fadeOut var(--duration-fast) var(--ease-in);
+
+  /* Slide */
+  --anim-slide-up: slideUp var(--duration-normal) var(--ease-power2-out);
+  --anim-slide-down: slideDown var(--duration-normal) var(--ease-power2-out);
+  --anim-slide-left: slideLeft var(--duration-normal) var(--ease-power2-out);
+  --anim-slide-right: slideRight var(--duration-normal) var(--ease-power2-out);
+
+  /* Scale */
+  --anim-scale-in: scaleIn var(--duration-normal) var(--ease-back-out);
+  --anim-scale-out: scaleOut var(--duration-fast) var(--ease-in);
+
+  /* Rotate */
+  --anim-rotate-in: rotateIn var(--duration-slower) var(--ease-back-out);
+
+  /* ========================================
+     TRANSITION PRESETS
+     ======================================== */
+  --transition-base: all var(--duration-fast) var(--ease-out);
+  --transition-colors: color var(--duration-fast) var(--ease-out),
+                       background-color var(--duration-fast) var(--ease-out),
+                       border-color var(--duration-fast) var(--ease-out);
+  --transition-opacity: opacity var(--duration-fast) var(--ease-out);
+  --transition-transform: transform var(--duration-normal) var(--ease-power2-out);
+  --transition-smooth: all var(--duration-normal) var(--ease-smooth);
+}
+
+/* ========================================
+   KEYFRAME ANIMATIONS
+   ======================================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleOut {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+}
+
+@keyframes rotateIn {
+  from {
+    transform: rotate(-180deg) scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: rotate(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ========================================
+   SCROLL ANIMATIONS (for scroll-driven)
+   ======================================== */
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes parallax {
+  to {
+    transform: translateY(calc(var(--scroll-progress, 0) * -100px));
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,5 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="white"/>
+  <path d="M200 50 Q250 150 200 250 Q150 150 200 50" fill="#27ae60"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#2c3e50">BALAJI SUGAR</text>
+</svg>

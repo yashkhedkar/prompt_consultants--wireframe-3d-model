@@ -1,0 +1,113 @@
+/**
+ * COLOR TOKENS
+ * Industrial theme with premium feel
+ * Using OKLCH for perceptually uniform colors
+ */
+
+:root {
+  /* ========================================
+     PRIMARY COLORS - Industrial Blue
+     ======================================== */
+  --color-primary: oklch(0.25 0.05 240);        /* Deep industrial blue */
+  --color-primary-light: oklch(0.35 0.06 240);  /* Lighter variant */
+  --color-primary-dark: oklch(0.15 0.04 240);   /* Darker variant */
+
+  /* Legacy hex values for compatibility */
+  --color-primary-hex: #003A70;
+  --color-primary-light-hex: #0052A3;
+  --color-primary-dark-hex: #002147;
+
+  /* ========================================
+     ACCENT COLORS - Engineering Orange
+     ======================================== */
+  --color-accent: oklch(0.65 0.18 30);          /* Vibrant orange */
+  --color-accent-light: oklch(0.75 0.16 35);    /* Lighter orange */
+  --color-accent-dark: oklch(0.55 0.20 25);     /* Darker orange */
+
+  /* Legacy hex values */
+  --color-accent-hex: #FF6B35;
+  --color-accent-light-hex: #FF8C5F;
+  --color-accent-dark-hex: #E85525;
+
+  /* ========================================
+     NEUTRAL COLORS - Gray Scale
+     ======================================== */
+  --color-neutral-50: oklch(0.98 0 0);          /* Almost white */
+  --color-neutral-100: oklch(0.95 0 0);         /* Very light gray */
+  --color-neutral-200: oklch(0.90 0 0);         /* Light gray */
+  --color-neutral-300: oklch(0.80 0 0);         /* Medium-light gray */
+  --color-neutral-400: oklch(0.70 0 0);         /* Medium gray */
+  --color-neutral-500: oklch(0.50 0 0);         /* True middle gray */
+  --color-neutral-600: oklch(0.40 0 0);         /* Medium-dark gray */
+  --color-neutral-700: oklch(0.30 0 0);         /* Dark gray */
+  --color-neutral-800: oklch(0.20 0 0);         /* Very dark gray */
+  --color-neutral-900: oklch(0.10 0 0);         /* Almost black */
+
+  /* Legacy hex values */
+  --color-neutral-50-hex: #FAFAFA;
+  --color-neutral-100-hex: #F5F5F5;
+  --color-neutral-200-hex: #E5E5E5;
+  --color-neutral-300-hex: #D4D4D4;
+  --color-neutral-400-hex: #A3A3A3;
+  --color-neutral-500-hex: #737373;
+  --color-neutral-600-hex: #525252;
+  --color-neutral-700-hex: #404040;
+  --color-neutral-800-hex: #262626;
+  --color-neutral-900-hex: #171717;
+
+  /* ========================================
+     SEMANTIC COLORS
+     ======================================== */
+  --color-success: oklch(0.60 0.20 150);        /* Green for success states */
+  --color-success-hex: #10B981;
+
+  --color-error: oklch(0.55 0.22 25);           /* Red for error states */
+  --color-error-hex: #EF4444;
+
+  --color-warning: oklch(0.70 0.18 70);         /* Yellow/orange for warnings */
+  --color-warning-hex: #F59E0B;
+
+  --color-info: oklch(0.60 0.18 220);           /* Blue for informational */
+  --color-info-hex: #3B82F6;
+
+  /* ========================================
+     SURFACE COLORS
+     ======================================== */
+  --color-background: oklch(1.0 0 0);           /* Pure white background */
+  --color-background-dark: oklch(0.10 0 0);     /* Dark background */
+  --color-surface: oklch(0.98 0 0);             /* Card/surface */
+  --color-surface-elevated: oklch(1.0 0 0);     /* Elevated surface (white) */
+
+  /* ========================================
+     TEXT COLORS
+     ======================================== */
+  --color-text-primary: oklch(0.15 0 0);        /* Primary text (almost black) */
+  --color-text-secondary: oklch(0.40 0 0);      /* Secondary text */
+  --color-text-tertiary: oklch(0.60 0 0);       /* Tertiary text (muted) */
+  --color-text-inverse: oklch(1.0 0 0);         /* White text for dark backgrounds */
+
+  /* ========================================
+     BORDER COLORS
+     ======================================== */
+  --color-border: oklch(0.85 0 0);              /* Default border */
+  --color-border-light: oklch(0.92 0 0);        /* Subtle border */
+  --color-border-dark: oklch(0.70 0 0);         /* Prominent border */
+  --color-border-accent: var(--color-accent);   /* Accent border (hover states) */
+
+  /* ========================================
+     SPECIAL EFFECTS
+     ======================================== */
+  --color-glow-primary: oklch(0.35 0.06 240 / 0.3);    /* Primary glow effect */
+  --color-glow-accent: oklch(0.65 0.18 30 / 0.3);      /* Accent glow effect */
+  --color-overlay: oklch(0.1 0 0 / 0.5);               /* Dark overlay */
+  --color-overlay-light: oklch(1.0 0 0 / 0.5);         /* Light overlay */
+}
+
+/* ========================================
+   DARK MODE OVERRIDES (Optional future enhancement)
+   ======================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Can be implemented later if dark mode is needed */
+  }
+}

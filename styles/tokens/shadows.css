@@ -1,0 +1,110 @@
+/**
+ * SHADOW TOKENS
+ * Premium elevation and depth system
+ */
+
+:root {
+  /* ========================================
+     BOX SHADOWS - Elevation levels
+     ======================================== */
+  --shadow-none: none;
+
+  --shadow-xs: 0 1px 2px 0 oklch(0.1 0 0 / 0.05);
+
+  --shadow-sm: 0 1px 3px 0 oklch(0.1 0 0 / 0.1),
+               0 1px 2px -1px oklch(0.1 0 0 / 0.1);
+
+  --shadow-md: 0 4px 6px -1px oklch(0.1 0 0 / 0.1),
+               0 2px 4px -2px oklch(0.1 0 0 / 0.1);
+
+  --shadow-lg: 0 10px 15px -3px oklch(0.1 0 0 / 0.1),
+               0 4px 6px -4px oklch(0.1 0 0 / 0.1);
+
+  --shadow-xl: 0 20px 25px -5px oklch(0.1 0 0 / 0.1),
+               0 8px 10px -6px oklch(0.1 0 0 / 0.1);
+
+  --shadow-2xl: 0 25px 50px -12px oklch(0.1 0 0 / 0.25);
+
+  /* ========================================
+     INNER SHADOWS
+     ======================================== */
+  --shadow-inner: inset 0 2px 4px 0 oklch(0.1 0 0 / 0.05);
+  --shadow-inner-md: inset 0 4px 8px 0 oklch(0.1 0 0 / 0.1);
+
+  /* ========================================
+     GLOW EFFECTS
+     ======================================== */
+  --glow-primary-sm: 0 0 10px oklch(0.35 0.06 240 / 0.3);
+  --glow-primary: 0 0 20px oklch(0.35 0.06 240 / 0.4);
+  --glow-primary-lg: 0 0 40px oklch(0.35 0.06 240 / 0.5);
+
+  --glow-accent-sm: 0 0 10px oklch(0.65 0.18 30 / 0.3);
+  --glow-accent: 0 0 20px oklch(0.65 0.18 30 / 0.4);
+  --glow-accent-lg: 0 0 40px oklch(0.65 0.18 30 / 0.5);
+
+  --glow-success: 0 0 20px oklch(0.60 0.20 150 / 0.4);
+  --glow-error: 0 0 20px oklch(0.55 0.22 25 / 0.4);
+  --glow-warning: 0 0 20px oklch(0.70 0.18 70 / 0.4);
+
+  /* ========================================
+     FOCUS RINGS
+     ======================================== */
+  --ring-primary: 0 0 0 3px oklch(0.35 0.06 240 / 0.3);
+  --ring-accent: 0 0 0 3px oklch(0.65 0.18 30 / 0.3);
+  --ring-error: 0 0 0 3px oklch(0.55 0.22 25 / 0.3);
+  --ring-success: 0 0 0 3px oklch(0.60 0.20 150 / 0.3);
+
+  /* ========================================
+     DROP SHADOWS (for filters)
+     ======================================== */
+  --drop-shadow-sm: drop-shadow(0 1px 2px oklch(0.1 0 0 / 0.1));
+  --drop-shadow: drop-shadow(0 4px 6px oklch(0.1 0 0 / 0.1));
+  --drop-shadow-lg: drop-shadow(0 10px 15px oklch(0.1 0 0 / 0.15));
+  --drop-shadow-xl: drop-shadow(0 20px 25px oklch(0.1 0 0 / 0.2));
+
+  /* ========================================
+     TEXT SHADOWS
+     ======================================== */
+  --text-shadow-sm: 0 1px 2px oklch(0.1 0 0 / 0.25);
+  --text-shadow: 0 2px 4px oklch(0.1 0 0 / 0.3);
+  --text-shadow-lg: 0 4px 8px oklch(0.1 0 0 / 0.35);
+
+  /* For light text on dark backgrounds */
+  --text-shadow-glow: 0 0 20px oklch(1.0 0 0 / 0.5);
+}
+
+/* ========================================
+   SHADOW UTILITY CLASSES
+   ======================================== */
+
+.shadow-xs { box-shadow: var(--shadow-xs); }
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow-md { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+.shadow-xl { box-shadow: var(--shadow-xl); }
+.shadow-2xl { box-shadow: var(--shadow-2xl); }
+.shadow-inner { box-shadow: var(--shadow-inner); }
+.shadow-none { box-shadow: none; }
+
+/* Glow effects */
+.glow-primary { box-shadow: var(--glow-primary); }
+.glow-primary-sm { box-shadow: var(--glow-primary-sm); }
+.glow-primary-lg { box-shadow: var(--glow-primary-lg); }
+.glow-accent { box-shadow: var(--glow-accent); }
+.glow-accent-sm { box-shadow: var(--glow-accent-sm); }
+.glow-accent-lg { box-shadow: var(--glow-accent-lg); }
+
+/* Combined shadows (elevation + glow) */
+.shadow-elevated-primary {
+  box-shadow: var(--shadow-lg), var(--glow-primary);
+}
+
+.shadow-elevated-accent {
+  box-shadow: var(--shadow-lg), var(--glow-accent);
+}
+
+/* Focus rings */
+.ring-primary { box-shadow: var(--ring-primary); }
+.ring-accent { box-shadow: var(--ring-accent); }
+.ring-error { box-shadow: var(--ring-error); }
+.ring-success { box-shadow: var(--ring-success); }

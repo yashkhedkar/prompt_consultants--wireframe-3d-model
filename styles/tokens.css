@@ -1,0 +1,18 @@
+/**
+ * DESIGN TOKENS
+ * Central import file for all design tokens
+ * Import this file in globals.css
+ */
+
+/* Import all token files */
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+@import './tokens/spacing.css';
+@import './tokens/shadows.css';
+@import './tokens/animations.css';
+
+/**
+ * Usage:
+ * These tokens are now available globally throughout the application
+ * Use them in your components like: color: var(--color-primary);
+ */

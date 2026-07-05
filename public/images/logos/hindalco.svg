@@ -1,0 +1,7 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="white"/>
+  <path d="M100 80 L140 80 L140 220 L100 220 Z" fill="#cf142b"/>
+  <path d="M260 80 L300 80 L300 220 L260 220 Z" fill="#cf142b"/>
+  <path d="M140 130 L260 130 L260 170 L140 170 Z" fill="#005eb8"/>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2c3e50">HINDALCO</text>
+</svg>
